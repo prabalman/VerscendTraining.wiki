@@ -7,7 +7,9 @@ Compare US Healthcare with other developed countries.
 •	Despite spending more on health care, Americans had poor health outcomes, including shorter life expectancy and greater prevalence of chronic conditions.
 
 Some findings:
+
 •	The United States is the highest spender on health care.
+
 Data from the OECD show that the U.S. spent 17.1 percent of its gross domestic product (GDP) on health care in 2013. This was almost 50 percent more than the next-highest spender (France, 11.6% of GDP) and almost double what was spent in the U.K. (8.8%). U.S. spending per person was equivalent to $9,086 (not adjusted for inflation).
 
 •	Private spending on health care is highest in the U.S.
