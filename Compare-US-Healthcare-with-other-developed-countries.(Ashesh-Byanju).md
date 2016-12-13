@@ -1,6 +1,6 @@
 Compare US Healthcare with other developed countries.
 
-•	This analysis draws upon data from the Organization for Economic Cooperation and Development (OECC) and other cross-national analyses to compare health care spending, supply, utilization, prices, and health outcomes across 13 high-income countries: Australia, Canada, Denmark, France, Germany, Japan, Netherlands, New Zealand, Norway, Sweden, Switzerland, the United Kingdom, and the United States.
+•	This analysis draws upon data from the Organization for Economic Cooperation and Development (OECD) and other cross-national analyses to compare health care spending, supply, utilization, prices, and health outcomes across 13 high-income countries: Australia, Canada, Denmark, France, Germany, Japan, Netherlands, New Zealand, Norway, Sweden, Switzerland, the United Kingdom, and the United States.
 
 •	In 2013, the U.S. spent far more on health care than these other countries. 
 •	Higher spending appeared to be largely driven by greater use of medical technology and higher health care prices, rather than more frequent doctor visits or hospital admissions.
