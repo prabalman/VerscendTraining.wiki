@@ -28,3 +28,5 @@ https://usinsuranceagents.com/us-health-care-compared-other-countries
 https://en.wikipedia.org/wiki/Health_care_in_the_United_States
 http://www.commonwealthfund.org/publications/fund-reports/2014/jun/mirror-mirror
 **/
+bikash
+ http://viewer.zmags.com/publication/3e10faa8#/3e10faa8/74
