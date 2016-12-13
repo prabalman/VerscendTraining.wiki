@@ -21,4 +21,10 @@ http://panmore.com/future-challenges-facing-health-care-united-states
 
 Ashesh
 http://www.commonwealthfund.org/publications/issue-briefs/2015/oct/us-health-care-from-a-global-perspective
+
+Pranish
+Reference:
+https://usinsuranceagents.com/us-health-care-compared-other-countries
+https://en.wikipedia.org/wiki/Health_care_in_the_United_States
+http://www.commonwealthfund.org/publications/fund-reports/2014/jun/mirror-mirror
 **/
