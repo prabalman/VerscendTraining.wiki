@@ -74,3 +74,49 @@ Oracle services SaaS, PaaS, IaaS
 Oracle and SAP 
 
 
+
+# PL/SQL 
+
+PL/SQL is a combination of SQL along with the procedural features of programming languages. It was developed by Oracle Corporation in the early 90's to enhance the capabilities of SQL.
+
+PL/SQL is one of three key programming languages embedded in the Oracle Database, along with SQL itself and Java.
+
+In Oracle database management, PL/SQL is a procedural language extension to Structured Query Language (SQL). The purpose of PL/SQL is to combine database language and procedural programming language. The basic unit in PL/SQL is called a block, which is made up of three parts: a declarative part, an executable part, and an exception-building part.
+
+DEFINITION
+PL/SQL (procedural language extension to Structured Query Language)
+Sponsored News
+Hyper-Convergence Delivers Better Mission-Critical Performance
+–SimpliVity
+Choosing the Right Hybrid Cloud Solution for Microsoft SQL Server
+–Rackspace
+See More
+Vendor Resources
+Oracle Database 11g on Windows: Development and Deployment
+–Oracle Corporation
+Unicenter® SQL-Station r7
+–Computer Associates.
+In Oracle database management, PL/SQL is a procedural language extension to Structured Query Language (SQL). The purpose of PL/SQL is to combine database language and procedural programming language. The basic unit in PL/SQL is called a block, which is made up of three parts: a declarative part, an executable part, and an exception-building part.
+
+
+Download this free guide
+Download Our Exclusive Big Data Analytics Guide
+An unbiased look at real-life analytics success stories, including a Time Warner Cable case study, and tips on how to evaluate big data tools. This guide will benefit BI and analytics pros, data scientists, business execs and project managers.
+Start Download
+Because PL/SQL allows you to mix SQL statements with procedural constructs, it is possible to use PL/SQL blocks and subprograms to group SQL statements before sending them to Oracle for execution. Without PL/SQL, Oracle must process SQL statements one at a time and, in a network environment, this can affect traffic flow and slow down response time. PL/SQL blocks can be compiled once and stored in executable form to improve response time.
+
+A PL/SQL program that is stored in a database in compiled form and can be called by name is referred to as a stored procedure. A PL/SQL stored procedure that is implicitly started when an INSERT, UPDATE or DELETE statement is issued against an associated table is called a trigger.
+
+Blocks : 
+
+- Declarative
+- Execulatble
+- Exception Building
+
+
+
+https://www.tutorialspoint.com/plsql/
+http://searchoracle.techtarget.com/definition/PL/SQL
+
+
+
