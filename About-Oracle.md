@@ -107,6 +107,10 @@ Because PL/SQL allows you to mix SQL statements with procedural constructs, it i
 
 A PL/SQL program that is stored in a database in compiled form and can be called by name is referred to as a stored procedure. A PL/SQL stored procedure that is implicitly started when an INSERT, UPDATE or DELETE statement is issued against an associated table is called a trigger.
 
+SQL (Structured Query Language) is a standardized programming language used for managing relational databases and performing various operations on the data in them. Initially created in the 1970s, SQL is regularly used by database administrators, as well as by developers writing data integration scripts and data analysts looking to set up and run analytical queries.
+
+The uses of SQL include modifying database table and index structures; adding, updating and deleting rows of data; and retrieving subsets of information from within a database for transaction processing and analytics applications. Queries and other SQL operations take the form of commands written as statements -- commonly used SQL statements include select, add, insert, update, delete, create, alter and truncate.
+
 Blocks : 
 
 - Declarative
@@ -117,6 +121,7 @@ Blocks :
 
 https://www.tutorialspoint.com/plsql/
 http://searchoracle.techtarget.com/definition/PL/SQL
+https://en.wikipedia.org/wiki/PL/SQL
 
 
 
