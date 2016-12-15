@@ -24,15 +24,32 @@ Administrative waste, system inefficiencies, billing errors and payment abuse al
 
 solutions
 
-claims editing
+# claims editing
 Verscend’s Claim Editing solution integrates with your current claim system to ensure the accurate coding of claims before you pay them. Our more than 17 million nationally sourced and customizable claim edits are applied in real-time or batch to automatically identify claim coding or payment policy violations.
 
+features
+Audit claims in real-time, batch mode or retrospectively
+Process claims against entire patient history in sub-seconds
+Customize rules engine for individual payment requirements
+Fully transparent open-source and specialty-sourced edits
+Efficient and cost-effective SaaS-based architecture
+Edit library developed and continuously maintained by a medical director-led team of licensed registered nurses and certified clinical coders
 
-clinical validation
+benefits
+Improve auto-adjudication rates
+Eliminate maintenance/testing of rule updates
+Promote payer and provider transparency
+Increase claims payment accuracy rates
+Integrate seamlessly with your existing editors
+Redistribute valuable clinical and IT resources
+
+# clinical validation
 Verscend’s Clinical Validation solution combines technology and expert clinical review services to validate complex claims before payment, further reducing medical costs.
 
 
-inpatient claim review
+
+
+# inpatient claim review
 Verscend extends clinical review to complex, high-dollar hospital bills with our Inpatient Claim Review services. While these claims may only compose one to two percent of your inpatient claims, they often represent twelve to fifteen percent of your hospital spend.
 
 
@@ -43,7 +60,8 @@ Those who seek to commit healthcare fraud and abuse are continually adapting. Of
 
 Verscend Technologies Fraud Detection solution combines advanced analytics and clinical investigative review to deliver actionable case referrals to cost containment staff and special investigations units (SIU). The result is pre- and post-pay protection from aberrant billing and known and emerging fraud schemes. Clients who self-report savings to us, per their process and accounting practices, report savings of between $0.40 and $1.70 PMPM.
 
-features
+
+# Features 
 Highly customizable rules, data feeds and user experience
 Predictive analytics, link-analysis and multi-variant models
 Profiling and scoring of high-risk providers and fraud schemes
@@ -57,13 +75,15 @@ Reduce false-positive allegations and open more cases--up to 80% case open rates
 Comply with state Medicaid program integrity requirements
 Simplify complex case tracking
 
-
-# Features 
-
 # Functions
+
 
 # Clients: 
 Oxeon
+Windsor Strategy Partners: cost prediction
+Acorn Research - Life expectancy tool 
+Community Partners of WNY
+Veritas Capital
 
 
 
@@ -73,6 +93,8 @@ https://www.verscend.com/solutions/payment-accuracy/claim-accuracy
 https://www.verscend.com/solutions/payment-accuracy/fraud-detection
 http://www.businesswire.com/news/home/20160927005122/en/Top-Healthcare-Organizations-Industry-Leaders-Converge-Verscend
 https://www.oxeonpartners.com/client/verisk-health/
+http://wnycommunitypartners.org/2016/07/08/868/
+http://www.businesswire.com/news/home/20091215005046/en/Verisk-Health-Windsor-Strategy-Partners-Launch-Actuarial
 
 
 
