@@ -57,3 +57,22 @@ Reduce false-positive allegations and open more cases--up to 80% case open rates
 Comply with state Medicaid program integrity requirements
 Simplify complex case tracking
 
+
+# Features 
+
+# Functions
+
+# Clients: 
+Oxeon
+
+
+
+REF: 
+https://www.verscend.com/client-center
+https://www.verscend.com/solutions/payment-accuracy/claim-accuracy
+https://www.verscend.com/solutions/payment-accuracy/fraud-detection
+http://www.businesswire.com/news/home/20160927005122/en/Top-Healthcare-Organizations-Industry-Leaders-Converge-Verscend
+https://www.oxeonpartners.com/client/verisk-health/
+
+
+
