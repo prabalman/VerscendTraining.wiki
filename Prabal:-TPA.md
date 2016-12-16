@@ -18,3 +18,6 @@ The Insurance Regulatory and Development Authority of India (IRDA) defines TPA a
 
 
 A Third Party Administrator (TPA) is a person or organization that processes claims and performs other administrative services in accordance with a service contract, usually in the field of employee benefits. More specifically, a TPA is neither the insurer (provider) nor the insured (employees or plan participants), but handles the administration of the plan including: processing, adjudication, and negotiation of claims; record-keeping, and maintenance of the plan. For more information on how a TPA can benefit your company, read about The Value of Outsourcing.
+
+Ref: 
+https://en.wikipedia.org/wiki/Third-party_administrator https://en.wikipedia.org/wiki/Self-insurance https://en.wikipedia.org/wiki/Comparison_of_the_healthcare_systems_in_Canada_and_the_United_States https://en.wikipedia.org/wiki/Health_care_in_the_United_States http://www.medindia.net/patients/insurance/tpa-for-claims-and-cashless-health-insurance.htm http://www.mycafeteriaplan.com/what-is-a-third-party-administrator-tpa/ http://www.businessdictionary.com/definition/third-party-administrator-TPA.html http://www.propertycasualty360.com/2015/04/14/heres-why-tpas-matter-to-the-insurance-industry
