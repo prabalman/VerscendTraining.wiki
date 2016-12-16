@@ -23,12 +23,12 @@ Technology timeline[edit]
 
 Oracle's E-delivery service (Oracle Software Delivery Cloud) provides generic downloadable Oracle software and documentation.
 
-Databases[edit]
+Databases
 Oracle Database
 Main article: Oracle Database
 Release 10: In 2004, Oracle Corporation shipped release 10g (g standing for "grid") as the then latest version of Oracle Database. (Oracle Application Server 10g using Java EE integrated with the server part of that version of the database, making it possible to deploy web-technology applications. The application server comprised the first middle-tier software designed for grid computing.[citation needed] The interrelationship between Oracle 10g and Java allowed developers to set up stored procedures written in the Java language, as well as those written in the traditional Oracle database programming language, PL/SQL.)
 Release 11: Release 11g became the current Oracle Database version in 2007. Oracle Corporation released Oracle Database 11g Release 2 in September 2009. This version was available in four commercial editions—Enterprise Edition, Standard Edition, Standard Edition One, and Personal Edition—and in one free edition—the Express Edition. The licensing of these editions shows various restrictions and obligations that are considered[by whom?] complex.[12] The Enterprise Edition (DB EE), the most expensive of the Database Editions, has the fewest restrictions — but nevertheless has complex licensing. Oracle Corporation constrains the Standard Edition (DB SE) and Standard Edition One (SE1) with more licensing restrictions, in accordance with their lower price.
-Release 12: Release 12c became available on July 1, 2013.[13]
+Release 12: Release 12c became available on July 1, 2013.
 Oracle Corporation has acquired and developed the following additional database technologies:
 
 Berkeley DB, which offers embedded database processing
@@ -51,9 +51,9 @@ Oracle SQL*Plus Worksheet, a component of Oracle Enterprise Manager (OEM)
 OEPE, Oracle Enterprise Pack for Eclipse
 Open Java Development Kit
 
-File systems[edit]
+File systems
 ZFS combines file-system and logical volume management functionality.
-Operating systems[edit]
+Operating systems
 Oracle Corporation develops and supports two operating systems: Oracle Solaris and Oracle Linux.
 
 Hardware
