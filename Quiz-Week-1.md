@@ -41,8 +41,11 @@ None
 ### Q: If an organization or the employer decides to bear the risk of its employees by oneself, such type of insurance is known as?
 
 A: Self Insurance
+
 Co insurance 
+
 Full insurance
+
 Health Coverage
 
 
