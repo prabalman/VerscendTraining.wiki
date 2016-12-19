@@ -12,8 +12,11 @@ America Healthcare Promotion Act
 ### Q2: Claims editing, clinical Validation, inpatient claim review and fraud detection help to promote? 
 
 A: Payment Accuracy
+
 Provider Network 
+
 Revenue Integrity 
+
 Population Health
 
 
