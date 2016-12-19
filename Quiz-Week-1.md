@@ -50,6 +50,30 @@ Co insurance
 Full insurance
 
 Health Coverage
+Which of the following should you contact to get a new insurance plan? 
+
+Doctor 
+A: Broker 
+PBM 
+Investment Banker
+
+
+The following claim review requires licensed professinoals and additional documentation during inpatient claim review 
+
+Simple review 
+ Compund review
+A: Complex review 
+Contingent review  
+
+The marketplaces which  allow uninsured induviduals to compare and shop for quality and affordable health plans is known as
+
+A:Healthcare Exchange
+Online Health Store
+ HDHP 
+Medicaid
+
+
+
 
 
 
