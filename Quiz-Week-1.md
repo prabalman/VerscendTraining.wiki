@@ -30,11 +30,11 @@ Declare your immediate family member
 
 ### Q: Who is responsible for handling aspects of employee benefit plans such as the processing of retirement plans and flexible spending accounts?
 
-A: TPA (Third Party Administrators)
+TPA (Third Party Administrators)
 
 Insurance Company 
 
-Both 
+A: Both 
 
 None
 
