@@ -143,7 +143,7 @@ no
 healthcare service provider
 
 
-Who is the claim issued to?
+### Q18 Who is the claim issued to?
 
 insurer
 
