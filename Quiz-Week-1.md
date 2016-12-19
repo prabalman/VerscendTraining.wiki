@@ -96,6 +96,49 @@ A: The Organization for Economic Co-operation and Development
 ### Q12: Verscend Technologies --------------------- solution offers a special staff called Special Investigation Unit. Under what schema does it categorize into?
 A: Fraud Detection
 
+Questions
+
+1.	Despite its high spending on health care, the U.S. has poor …………………….
+
+A.Population Health
+
+Health condition
+
+Medical condition
+
+All of the above
+
+
+2.	Reason for Denied Claims
+
+A.Treatment not covered by policy
+
+Claims not filed within time limits
+
+Both A and B
+
+None
+
+3.	Claim editing systems are unable to adequately analyze many claims due to …………………….
+
+A.clinical complexity
+
+clinical validation
+
+clinical analysis
+
+none of the above 
+
+
+
+Answer
+1.	Population health
+
+2.	C
+
+3.	clinical complexity
+
+
 
 
 
