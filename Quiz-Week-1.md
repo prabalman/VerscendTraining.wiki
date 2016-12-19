@@ -101,6 +101,39 @@ Under which domain does SIU(Special investigation Unit) fall under?
 
 Fraud Detection
 
+Questions
+
+1.	Despite its high spending on health care, the U.S. has poor …………………….
+
+A.Population Health
+
+Health condition
+
+Medical condition
+
+All of the above
+
+
+2.	Reason for Denied Claims
+
+Treatment not covered by policy
+
+Claims not filed within time limits
+
+C.	Both A and B
+
+None
+
+3.	Claim editing systems are unable to adequately analyze many claims due to …………………….
+
+A.	clinical complexity
+
+clinical validation
+
+clinical analysis
+
+none of the above 
+
 
 Is a childless adult under poverty line eligible for the medicaid program?
 
