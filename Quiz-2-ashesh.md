@@ -1,4 +1,5 @@
 Questions
+
 1.	Despite its high spending on health care, the U.S. has poor …………………….
 
 2.	Reason for Denied Claims
