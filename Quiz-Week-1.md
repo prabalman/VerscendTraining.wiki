@@ -21,7 +21,7 @@ Population Health
 
 
 
-### Q: What does the insurance mandate require you to do ?
+### Q3: What does the insurance mandate require you to do ?
 
 A: Have an insurance plan or pay a fine.
 
@@ -31,7 +31,7 @@ Switch to a government insurance Plan
 
 Declare your immediate family member 
 
-### Q: Who is responsible for handling aspects of employee benefit plans such as the processing of retirement plans and flexible spending accounts?
+### Q4: Who is responsible for handling aspects of employee benefit plans such as the processing of retirement plans and flexible spending accounts?
 
 TPA (Third Party Administrators)
 
@@ -41,7 +41,7 @@ A: Both
 
 None
 
-### Q: If an organization or the employer decides to bear the risk of its employees by oneself, such type of insurance is known as?
+### Q5: If an organization or the employer decides to bear the risk of its employees by oneself, such type of insurance is known as?
 
 A: Self Insurance
 
@@ -50,7 +50,8 @@ Co insurance
 Full insurance
 
 Health Coverage
-**Which of the following should you contact to get a new insurance plan? **
+
+### Q6: Which of the following should you contact to get a new insurance plan? 
 
 Doctor 
 
@@ -61,7 +62,7 @@ PBM
 Investment Banker
 
 
-**The following claim review requires licensed professinoals and additional documentation during inpatient claim review **
+### Q7: The following claim review requires licensed professinoals and additional documentation during inpatient claim review 
 
 Simple review 
 
@@ -71,15 +72,29 @@ A: Complex review
 
 Contingent review  
 
-**The marketplaces which  allow uninsured induviduals to compare and shop for quality and affordable health plans is known as**
+### Q8: The marketplaces which  allow uninsured induviduals to compare and shop for quality and affordable health plans is known as
 
 A:Healthcare Exchange
 
 Online Health Store
 
- HDHP 
+HDHP 
 
 Medicaid
+
+### Q9:One Exabyte = ? GB
+A: 1 billion Gigabytes
+
+### Q10: When was the Health Maintenance Organization act formed?
+A: 1973 AD
+
+
+### Q11: Give the full form of OECD?
+A: The Organization for Economic Co-operation and Development
+
+
+### Q12: Verscend Technologies --------------------- solution offers a special staff called Special Investigation Unit. Under what schema does it categorize into?
+A: Fraud Detection
 
 
 
