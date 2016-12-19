@@ -96,51 +96,25 @@ A: The Organization for Economic Co-operation and Development
 ### Q12: Verscend Technologies --------------------- solution offers a special staff called Special Investigation Unit. Under what schema does it categorize into?
 A: Fraud Detection
 
-Questions
 
-1.	Despite its high spending on health care, the U.S. has poor …………………….
+Under which domain does SIU(Special investigation Unit) fall under?
 
-A.Population Health
-
-Health condition
-
-Medical condition
-
-All of the above
+Fraud Detection
 
 
-2.	Reason for Denied Claims
+Is a childless adult under poverty line eligible for the medicaid program?
 
-A.Treatment not covered by policy
-
-Claims not filed within time limits
-
-Both A and B
-
-None
-
-3.	Claim editing systems are unable to adequately analyze many claims due to …………………….
-
-A.clinical complexity
-
-clinical validation
-
-clinical analysis
-
-none of the above 
+no
 
 
+who issues a claim?
 
-Answer
-1.	Population health
-
-2.	C
-
-3.	clinical complexity
+healthcare service provider
 
 
+Who is the claim issued to?
 
-
+insurer
 
 
 
